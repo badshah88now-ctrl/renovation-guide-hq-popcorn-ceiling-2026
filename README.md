@@ -1,0 +1,1 @@
+# renovation-guide-hq-popcorn-ceiling-2026
